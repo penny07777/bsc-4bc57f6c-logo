@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "notice": "A dated publication snapshot, not an automatically updated feed. The market page queries current sources from the browser.",
+  "createdAt": "2026-12-25T04:54:08.212Z",
+  "sources": {
+    "pool": "https://bscscan.com/address/0x4cfe59aAb1Da5b7aAfc6E7b3aaF4BCd48cC73b4d",
+    "exchangeData": "https://api.dexscreener.com/latest/dex/pairs/bsc/0x4cfe59aab1da5b7aafc6e7b3aaf4bcd48cc73b4d",
+    "holderData": "https://api.geckoterminal.com/api/v2/networks/bsc/tokens/0x4bc57f6ca3840db90489b05ca3d79555d7207db4/info"
+  },
+  "chain": {
+    "chainId": 56,
+    "token": "0x4bc57F6CA3840dB90489b05CA3d79555D7207db4",
+    "quoteToken": "0x55d398326f99059fF775485246999027B3197955",
+    "pair": "0x4cfe59aAb1Da5b7aAfc6E7b3aaF4BCd48cC73b4d",
+    "block": 141348036,
+    "hash": "0xd4ba45a878a8378d3c1ffcaf344ad5c0bde108e7584157254f1b07a4470e79fd",
+    "blockTime": 1798174446,
+    "lastPoolSync": 1798164450,
+    "baseRaw": "669395118177515119098",
+    "quoteRaw": "96930029012023852",
+    "supplyRaw": "27500000000000000000000000000000",
+    "nodeCount": 3
+  },
+  "activity": {
+    "pair": "0x4cfe59aAb1Da5b7aAfc6E7b3aaF4BCd48cC73b4d",
+    "token": "0x4bc57F6CA3840dB90489b05CA3d79555D7207db4",
+    "quoteToken": "0x55d398326f99059fF775485246999027B3197955",
+    "observed": 1798174448,
+    "usd": "0.0001448",
+    "liquidityUSD": 0.19,
+    "volume24": 0.26,
+    "buys24": 11,
+    "sells24": 4
+  },
+  "holders": {
+    "token": "0x4bc57F6CA3840dB90489b05CA3d79555D7207db4",
+    "count": 40,
+    "asOf": 1798174172
+  }
+}
