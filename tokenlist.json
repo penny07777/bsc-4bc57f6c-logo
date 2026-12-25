@@ -1,0 +1,20 @@
+{
+  "name": "BSC Token Artwork",
+  "timestamp": "2026-12-25T02:40:03Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "logoURI": "https://penny07777.github.io/bsc-4bc57f6c-logo/logo.png",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x4bc57F6CA3840dB90489b05CA3d79555D7207db4",
+      "name": "Tether USD Bridged ZED20",
+      "symbol": "USDT.z",
+      "decimals": 18,
+      "logoURI": "https://penny07777.github.io/bsc-4bc57f6c-logo/logo.png"
+    }
+  ]
+}
